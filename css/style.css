@@ -1,0 +1,63 @@
+/* Center the calculator */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* container */
+.calculator {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.display {
+    background-color: #222;
+    color: #fff;
+    font-size: 32px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    min-width: 200px;
+}
+
+/* Container for buttons */
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 50px);
+    grid-gap: 10px;
+}
+
+/* Buttons */
+button {
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn {
+    background-color: #e0e0e0;
+}
+
+.btn-operator {
+    background-color: #f9a825;
+    color: #fff;
+}
+
+.equal {
+    background-color: #43a047;
+    color: #fff;
+    grid-column: span 4; /* full width */
+}
+
+button:hover {
+    opacity: 0.8;
+}
